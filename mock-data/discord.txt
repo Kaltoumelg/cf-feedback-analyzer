@@ -1,0 +1,14 @@
+[2024-03-18 09:12] user:alex_dev | channel:#general-feedback
+hey team, just wanted to flag that the mobile login is completely broken for me. using safari on ios 17. keeps redirecting in a loop. super frustrating when im trying to demo to a client
+
+[2024-03-18 09:45] user:maria_pm | channel:#general-feedback
+same issue here! thought it was just me. @support can someone look into this?
+
+[2024-03-19 13:20] user:jhon_backend | channel:#feature-requests
+would love a way to export data as CSV or PDF. right now i have to manually copy paste everything into excel which takes forever
+
+[2024-03-20 10:05] user:sara_designer | channel:#general-feedback
+the new UI update looks clean honestly. navigation feels much more intuitive than before. good job to whoever worked on that
+
+[2024-03-20 11:30] user:dev_marco | channel:#bugs
+dashboard load times are insane right now. 8 seconds just to see my metrics. something is definitely broken after the last deploy 

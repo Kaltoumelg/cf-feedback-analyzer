@@ -1,0 +1,6 @@
+ticket_id,source,subject,body,priority,status,created_at,user_plan
+ST-1021,support,Cannot login on mobile,I am unable to log in using my Google account on my iPhone. The page loads but then goes blank after the Google screen. This has been happening for 3 days.,high,open,2024-03-18T08:00:00Z,pro
+ST-1022,support,Slow loading times,Our entire team is experiencing very slow load times on the dashboard. Pages take 6-10 seconds. This is affecting our daily workflow.,high,open,2024-03-19T09:30:00Z,enterprise
+ST-1023,support,How to export data?,Is there a way to export our usage data to Excel or CSV? We need this for our monthly reporting.,medium,open,2024-03-19T14:00:00Z,free
+ST-1024,support,Billing page error,When I click on billing I get a white screen. I need to update my payment method.,high,open,2024-03-20T10:15:00Z,pro
+ST-1025,support,Great experience overall,Just wanted to say the product has improved a lot lately. Onboarding my new team members was really easy.,low,closed,2024-03-20T12:00:00Z,enterprise

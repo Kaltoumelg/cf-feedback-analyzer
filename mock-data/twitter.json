@@ -1,0 +1,29 @@
+[
+  {
+    "id": "tw-001",
+    "source": "twitter",
+    "text": "Can't log into @yourapp on my phone AGAIN. Third time this week. Switching to a competitor if this isn't fixed soon 😤",
+    "user": { "followers": 840, "verified": false },
+    "created_at": "2024-03-18T18:44:00Z",
+    "likes": 12,
+    "retweets": 3
+  },
+  {
+    "id": "tw-002",
+    "source": "twitter",
+    "text": "Just discovered @yourapp and the onboarding is genuinely one of the smoothest I've seen. Got set up in under 5 minutes 🙌",
+    "user": { "followers": 2100, "verified": false },
+    "created_at": "2024-03-19T11:10:00Z",
+    "likes": 45,
+    "retweets": 7
+  },
+  {
+    "id": "tw-003",
+    "source": "twitter",
+    "text": "why is @yourapp dashboard so slow today?? every click takes forever. is there an outage?",
+    "user": { "followers": 310, "verified": false },
+    "created_at": "2024-03-19T15:30:00Z",
+    "likes": 8,
+    "retweets": 1
+  }
+]

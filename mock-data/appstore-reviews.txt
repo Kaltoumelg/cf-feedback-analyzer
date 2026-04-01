@@ -1,0 +1,15 @@
+[rating:1 | date:2024-03-18 | version:2.4.1]
+Broken login
+Can't even get into the app anymore. Keeps kicking me back to the login screen when I try to use Sign in with Apple. Worked fine before the update. Needs an urgent fix.
+
+[rating:2 | date:2024-03-19 | version:2.4.1]
+Way too slow
+The app has become really sluggish. Opening the dashboard takes forever. Used to be instant. Not sure what changed in the latest update but please revert it.
+
+[rating:5 | date:2024-03-19 | version:2.4.1]
+Love the new design
+The redesign looks fantastic. Everything is where I expect it to be and the app feels much faster to navigate. Keep it up!
+
+[rating:3 | date:2024-03-20 | version:2.4.1]
+Missing export feature
+Good app overall but really need a CSV export option. I have to manually copy data every week for my reports. Would be a 5 star app with this one feature added.
